@@ -1,4 +1,4 @@
-# Paper Experiments
+# Matching VAR Time Series Experiments
 
 This repository contains the notebook used for the experiments in the paper:
 
