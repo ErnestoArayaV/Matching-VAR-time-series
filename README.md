@@ -6,7 +6,7 @@ This repository contains the notebook used for the experiments in the paper:
 Read the paper here: [ArXiv link](https://arxiv.org/pdf/2511.18553)
 
 ## Contents
-- `experiments.ipynb`: notebook reproducing the main experiments.
+- `matching_correlated_time_series.ipynb`: notebook reproducing the main experiments.
 
 ## Requirements
 - Python 3.x
